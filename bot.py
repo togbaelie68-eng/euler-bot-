@@ -6,7 +6,7 @@ import math
 import time
 import urllib.parse
 TOKEN = "9191820575:AAHCkK1OS1cP6kbc8l6GZ-NoCe3ARhTKh2I"
-BASE = "https://api.telegram.org/bot" + TOKEN + "/"
+BASE = "https://api.telegram.org/bot"9191820575:AAHCkK1OS1cP6kbc8l6GZ-NoCe3ARhTKh2I "/"
 MATCHS = [
     ("Toronto Maple Leafs", "Boston Bruins", 6.39),
     ("Calgary Flames", "New Jersey Devils", 5.92),
